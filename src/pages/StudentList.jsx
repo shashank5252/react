@@ -68,6 +68,10 @@ export default function StudentList({ students, updateStudents, storageError }) 
                         <span className="avatar">{student.name.split(/\s+/).slice(0, 2).map((part) => part[0]).join('').toUpperCase()}</span>
                         <div><span className="student-name">{student.name}</span><span className="student-email">{student.email}</span></div>
                       </div>
+
+
+
+                      
                     </td>
                     <td><span className="roll-number">{student.rollNumber}</span></td>
                     <td><span className="course-name">{student.course}</span><span className="year-label">Year {student.year}</span></td>
